@@ -1,0 +1,11 @@
+Week	Python	DSA	System Design	SRE/AIOps	DevOps
+Week 1	Write basic programs independently	Solve 3 Easy problems	Explain SLI, SLO, SLA	Define error budgets	Use Linux and Git
+Week 2	Build CSV automation	Solve 3 Easy problems	Explain caching and load balancing	Create monitoring alerts	Build Docker containers
+Week 3	Use APIs and logging	Solve 3–4 problems	Explain failover and replication	Document an incident	Deploy an application on Kubernetes
+Week 4	Complete monitoring script	Solve 3–4 problems	Design a monitoring system	Explain alert correlation	Build a basic CI/CD pipeline
+
+Use this scoring system:
+- 0 — Not started
+- 1 — Studied the topic
+- 2 — Completed the practical task with help
+- 3 — Completed independently and can explain it
